@@ -487,3 +487,8 @@ func HelloE2E202611261652371503() string {
 func HelloE2E202611262151585332() string {
 	return "e2e-cross-repo-spawn-20261126-215158-5332"
 }
+
+// HelloE2E202612160619501087 returns the run-unique token for the 20261216-061950 cross-repo spawn e2e run.
+func HelloE2E202612160619501087() string {
+	return "e2e-cross-repo-spawn-20261216-061950-1087"
+}
